@@ -1,0 +1,5 @@
+hostname
+привет от Анны Чайковой Алексеевны 
+Это сообщение от student c компьютера medphys-204-15
+сообщение находится в дирректории /home/student/chaikova/network_lab
+сегодняшняя дата Fri Oct  9 14:26:21 MSK 2026
