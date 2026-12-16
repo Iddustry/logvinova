@@ -1,0 +1,14 @@
+whoami
+cat > message.txt<< EOF
+
+Привет от Поляниной Юлии Николевны
+student
+cat > message.txt<< EOF
+whoami
+cat > message.txt<< EOF
+
+Привет от Поляниной Юлии Николевны!
+Это сообщение от пользователя student, с компьютера medphys-204-14
+Сообщен6ие находится в директории /home/student/polianina/network_lab
+Сегодняшяя дата Fri Oct  12 14:35:40 MSK 2026
+Файл был получен компьютером medphys-204-17
