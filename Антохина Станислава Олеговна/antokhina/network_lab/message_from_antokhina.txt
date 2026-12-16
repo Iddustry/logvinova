@@ -1,0 +1,7 @@
+"привет от medphys-204-1"
+cat > message.txt << EDF
+"привет от student  pts/1        2026-10-05 10:02 (:1)!"
+"это сообщение от хоста: medphys-204-1."
+"сообщение находится в папке /home/student/antokhina/network_lab."
+"сегодняшняя дата: Mon Oct  5 10:38:07 MSK 2026."
+Файл был получен компьютером medphys-204-2
