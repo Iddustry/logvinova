@@ -1,0 +1,13 @@
+whoami
+cat > message.txt<< EOF
+
+Привет от Субашиева Матвея Ильича
+student
+cat > message.txt<< EOF
+whoami
+cat > message.txt<< EOF
+
+Привет от Дунаева Олега Алексеевича!
+Это сообщение от пользователя student, с компьютера medphys-204-15
+Сообщен6ие находится в директории /home/student/subashiev/network_lab
+Сегодняшяя дата Fri Oct  12 14:35:40 MSK 2026
